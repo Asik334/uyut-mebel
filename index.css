@@ -61,7 +61,6 @@ body {
 .btn-outline {
     border: 1px solid var(--gold);
     color: var(--gold);
-    margin-left: 15px;
 }
 
 .btn-outline:hover {
@@ -464,10 +463,11 @@ section {
         font-size: 16px;
     }
 
-    .btn {
-        width: 100%;
-        text-align: center;
-    }
+    .hero-btns .btn {
+    width: 100%;
+    max-width: 320px;
+}
+
 }
 
 @media (max-width: 480px) {
@@ -499,4 +499,11 @@ section {
 /* Более премиальные кнопки */
 .btn {
     border-radius: 4px;
+}
+
+.hero-btns {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
 }
