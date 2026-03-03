@@ -384,3 +384,119 @@ section {
         font-size: 18px;
     }
 }
+
+/* ===== УЛУЧШЕННАЯ МОБИЛЬНАЯ АДАПТАЦИЯ ===== */
+
+@media (max-width: 992px) {
+
+    section {
+        padding: 70px 0;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .contact-box {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 15px 0;
+    }
+
+    .header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .hero {
+        height: auto;
+        padding: 140px 0 100px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 30px;
+    }
+
+    .contact-form input {
+        font-size: 16px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .gold-text {
+        font-size: 32px;
+    }
+
+    .stat-card {
+        padding: 25px;
+    }
+}
+
+/* Плавная анимация появления блоков */
+section {
+    animation: fadeInUp 1s ease both;
+}
+
+/* Более мягкая тень */
+.service-card,
+.stat-card {
+    border-radius: 8px;
+}
+
+/* Более премиальные кнопки */
+.btn {
+    border-radius: 4px;
+}
